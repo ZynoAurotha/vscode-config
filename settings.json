@@ -1,0 +1,67 @@
+{
+    "workbench.colorTheme": "Visual Studio 2019 Dark",
+    "workbench.iconTheme": "vscode-icons",
+    "workbench.colorCustomizations": {
+        "editorBracketHighlight.foreground1" : "#895CE6",
+        "editorBracketHighlight.foreground2" : "#E489F4",
+        "editorBracketHighlight.foreground3" : "#FC8EE4",
+        "editorBracketHighlight.foreground4" : "#FCBFBB",
+        "editorBracketHighlight.foreground5" : "#FBDDC4",
+        "statusBar.background" : "#393053",
+        "activityBar.background" : "#404258",
+        "titleBar.activeBackground" :"#404258",
+        "statusBarItem.remoteBackground": "#9534EB",
+        "list.activeSelectionBackground": "#9534EB",
+        "tree.indentGuidesStroke": "#9534EB",
+        "focusBorder": "#9534EB",
+        "button.background": "#9534EB",
+        "progressBar.background": "#9534EB",
+        //"selection.background": "#9534EB",
+        "activityBarBadge.background": "#9534EB",
+    },
+    "editor.fontSize": 18,
+    "editor.bracketPairColorization.enabled": true,
+    "editor.guides.bracketPairs": "active",
+    "indentRainbow.updateDelay": 100,
+    "indentRainbow.colors": [
+    
+        "#895CE6",
+        "#E489F4",
+        "#FC8EE4",
+        "#FCBFBB",
+        "#FBDDC4"
+    ],
+    "background.fullscreen": {
+    // Local images can be dragged into the browser to quickly get the file protocol address from the address bar
+        "images": ["file:///C:/Users/meowc/AppData/Roaming/Code/User/vscode-background/purple-synthwave-city.jpg"],
+        "opacity": 0.15,
+        "size": "cover",
+        "position": "cover",
+        "interval": 0,
+        "random": false
+    },
+    "git.suggestSmartCommit": false,
+    "git.autofetch": true,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.tabSize": 2,
+    "background.panel": {
+        "images": [],
+        "opacity": 0.1,
+        "size": "cover",
+        "position": "center",
+        "interval": 0,
+        "random": false
+    },
+    "background.sidebar": {
+
+        "images": [],
+        "opacity": 0.1,
+        "size": "cover",
+        "position": "center",
+        "interval": 0,
+        "random": false
+    },
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    // `sidebar` and `panel` have the same config as `fullscreen`
+}
